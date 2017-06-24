@@ -1,1 +1,1 @@
-![shanto](shantomimi0016@gmail.com)Welcome to the spidy wiki!
+Welcome to the spidy Web Crawler wiki!
